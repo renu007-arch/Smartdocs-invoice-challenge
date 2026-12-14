@@ -1,0 +1,372 @@
+[
+  {
+    "id": "bfdb2d1b-5dc3-4129-8e06-2a0a5ef69335",
+    "vendorName": "Sunrise Office Solutions Pvt. Ltd.",
+    "invoiceNumber": "SOS-2026-118",
+    "invoiceDate": "14 December 2026",
+    "lineItems": [
+      {
+        "description": "Wireless Keyboard",
+        "quantity": 2,
+        "unitPrice": 1200,
+        "amount": 2400
+      },
+      {
+        "description": "Wireless Mouse",
+        "quantity": 3,
+        "unitPrice": 650,
+        "amount": 1950
+      },
+      {
+        "description": "USB-C Hub",
+        "quantity": 1,
+        "unitPrice": 2500,
+        "amount": 2500
+      }
+    ],
+    "subtotal": 6850,
+    "tax": 1233,
+    "total": 8083,
+    "status": "Duplicate",
+    "alerts": [
+      "Possible duplicate invoice: matching file or vendor + invoice number."
+    ],
+    "fileName": "sample_invoice_extraction_test.pdf",
+    "fileHash": "52bc756b71aa9645f0ba4b743d133956d8dac9b0ef8266fc044975995c464580",
+    "createdAt": "2026-12-14T06:53:18.467Z"
+  },
+  {
+    "id": "8afc84fb-2d5b-4ddc-9390-1e73b316e258",
+    "vendorName": "Sunrise Office Solutions Pvt. Ltd.",
+    "invoiceNumber": "SOS-2026-118",
+    "invoiceDate": "2026-12-14",
+    "lineItems": [
+      {
+        "description": "Wireless Keyboard",
+        "quantity": 2,
+        "unitPrice": 1200,
+        "amount": 2400
+      },
+      {
+        "description": "Wireless Mouse",
+        "quantity": 3,
+        "unitPrice": 650,
+        "amount": 1950
+      },
+      {
+        "description": "USB-C Hub",
+        "quantity": 1,
+        "unitPrice": 2500,
+        "amount": 2500
+      }
+    ],
+    "subtotal": 6850,
+    "tax": 1233,
+    "total": 8083,
+    "status": "Verified",
+    "alerts": [],
+    "fileName": "sample_invoice_extraction_test.pdf",
+    "fileHash": "52bc756b71aa9645f0ba4b743d133956d8dac9b0ef8266fc044975995c464580",
+    "createdAt": "2026-12-14T06:52:50.105Z"
+  },
+  {
+    "id": "a93aa2c5-70df-4ba7-988e-4f3fb2269bca",
+    "vendorName": "East Repair Inc.",
+    "invoiceNumber": "US-001",
+    "invoiceDate": "11/02/2019",
+    "lineItems": [
+      {
+        "description": "Front end rear brake cables",
+        "quantity": 1,
+        "unitPrice": 100,
+        "amount": 100
+      },
+      {
+        "description": "New set of pedal arms",
+        "quantity": 2,
+        "unitPrice": 15,
+        "amount": 30
+      },
+      {
+        "description": "Labor 3hrs",
+        "quantity": 3,
+        "unitPrice": 5,
+        "amount": 15
+      }
+    ],
+    "subtotal": 145,
+    "tax": 9.06,
+    "total": 154.06,
+    "status": "Duplicate",
+    "alerts": [
+      "Possible duplicate invoice: matching file or vendor + invoice number."
+    ],
+    "fileName": "Screenshot 2026-12-12 213321.png",
+    "fileHash": "df0af3a403b24bebf0f2222ddda4589803daba4b8bc3af9f1d0eb7b3d7bd098d",
+    "createdAt": "2026-12-14T06:50:39.035Z"
+  },
+  {
+    "id": "73fad740-91ff-4c31-a5a0-6008ed0be5b0",
+    "vendorName": "East Repair Inc.",
+    "invoiceNumber": "US-001",
+    "invoiceDate": "11/02/2019",
+    "lineItems": [
+      {
+        "description": "Front end rear brake cables",
+        "quantity": 1,
+        "unitPrice": 100,
+        "amount": 100
+      },
+      {
+        "description": "New set of pedal arms",
+        "quantity": 2,
+        "unitPrice": 15,
+        "amount": 30
+      },
+      {
+        "description": "Labor 3hrs",
+        "quantity": 3,
+        "unitPrice": 5,
+        "amount": 15
+      }
+    ],
+    "subtotal": 145,
+    "tax": 9.06,
+    "total": 154.06,
+    "status": "Duplicate",
+    "alerts": [
+      "Possible duplicate invoice: matching file or vendor + invoice number."
+    ],
+    "fileName": "Screenshot 2026-12-12 213321.png",
+    "fileHash": "df0af3a403b24bebf0f2222ddda4589803daba4b8bc3af9f1d0eb7b3d7bd098d",
+    "createdAt": "2026-12-14T06:49:20.431Z"
+  },
+  {
+    "id": "ec696410-e4f5-47d1-8566-aa896a0003e3",
+    "vendorName": "ACME OFFICE SUPPLIES",
+    "invoiceNumber": "INV-2026-1042",
+    "invoiceDate": "2026-12-12",
+    "lineItems": [
+      {
+        "description": "Laptop accessories",
+        "quantity": 2,
+        "unitPrice": 1500,
+        "amount": 3000
+      },
+      {
+        "description": "Wireless keyboard",
+        "quantity": 3,
+        "unitPrice": 800,
+        "amount": 2400
+      },
+      {
+        "description": "USB-C adapter",
+        "quantity": 2,
+        "unitPrice": 500,
+        "amount": 1000
+      }
+    ],
+    "subtotal": 6400,
+    "tax": 1152,
+    "total": 7552,
+    "status": "Duplicate",
+    "alerts": [
+      "Possible duplicate invoice: matching file or vendor + invoice number."
+    ],
+    "fileName": "sample_supplier_invoice.pdf",
+    "fileHash": "60069f4e03734cb2dc955205cf923f14220cdf0cb3b2b849a03ebd701f8ddd57",
+    "createdAt": "2026-12-14T06:48:33.943Z"
+  },
+  {
+    "id": "17176bca-917a-46e3-a49e-07da4f79f853",
+    "vendorName": "Nova Office Systems Pvt. Ltd.",
+    "invoiceNumber": "NOS-2026-510",
+    "invoiceDate": "2026-12-14",
+    "lineItems": [
+      {
+        "description": "Laptop docking station",
+        "quantity": 2,
+        "unitPrice": 2500,
+        "amount": 5000
+      },
+      {
+        "description": "Wireless mouse",
+        "quantity": 5,
+        "unitPrice": 400,
+        "amount": 2000
+      },
+      {
+        "description": "USB-C cable",
+        "quantity": 10,
+        "unitPrice": 150,
+        "amount": 1500
+      },
+      {
+        "description": "Ergonomic keyboard",
+        "quantity": 3,
+        "unitPrice": 800,
+        "amount": 2400
+      },
+      {
+        "description": "Monitor stand",
+        "quantity": 2,
+        "unitPrice": 550,
+        "amount": 1100
+      },
+      {
+        "description": "On-site setup service",
+        "quantity": 1,
+        "unitPrice": 1000,
+        "amount": 1000
+      }
+    ],
+    "subtotal": 13000,
+    "tax": 2340,
+    "total": 15340,
+    "status": "Verified",
+    "alerts": [],
+    "fileName": "invoice_5_multiple_line_items_test.pdf",
+    "fileHash": "9f9745a296825410f99824cafe3d722187d5b19419d9c1f50b1513fe86661c75",
+    "createdAt": "2026-12-13T19:37:09.596Z"
+  },
+  {
+    "id": "1f95dfa6-3018-45ed-9e96-8362225680d9",
+    "vendorName": "Bright Technologies Pvt. Ltd.",
+    "invoiceNumber": "BT-2026-205",
+    "invoiceDate": "14-Dec-2026",
+    "lineItems": [
+      {
+        "description": "Network security appliance",
+        "quantity": 1,
+        "unitPrice": 6000,
+        "amount": 6000
+      },
+      {
+        "description": "Installation and configuration",
+        "quantity": 1,
+        "unitPrice": 2500,
+        "amount": 2500
+      },
+      {
+        "description": "Annual support service",
+        "quantity": 1,
+        "unitPrice": 1500,
+        "amount": 1500
+      }
+    ],
+    "subtotal": 10000,
+    "tax": 1800,
+    "total": 12000,
+    "status": "Review",
+    "alerts": [
+      "Subtotal + tax does not match total."
+    ],
+    "fileName": "invoice_4_tax_verification_test.pdf",
+    "fileHash": "85f59d519b32e4571a1e3c51d7a15346c1de5b8728c70504bf8c9bb2196292f6",
+    "createdAt": "2026-12-13T19:32:42.088Z"
+  },
+  {
+    "id": "f9bd77d8-93be-4b03-bd36-6f11fcfd5874",
+    "vendorName": "East Repair Inc.",
+    "invoiceNumber": "US-001",
+    "invoiceDate": "11/02/2019",
+    "lineItems": [
+      {
+        "description": "Front and rear brake cables",
+        "quantity": 1,
+        "unitPrice": 100,
+        "amount": 100
+      },
+      {
+        "description": "New set of pedal arms",
+        "quantity": 2,
+        "unitPrice": 15,
+        "amount": 30
+      },
+      {
+        "description": "Labor 3hrs",
+        "quantity": 3,
+        "unitPrice": 5,
+        "amount": 15
+      }
+    ],
+    "subtotal": 145,
+    "tax": 9.06,
+    "total": 154.06,
+    "status": "Verified",
+    "alerts": [],
+    "fileName": "Screenshot 2026-12-12 213321.png",
+    "fileHash": "df0af3a403b24bebf0f2222ddda4589803daba4b8bc3af9f1d0eb7b3d7bd098d",
+    "createdAt": "2026-12-13T19:29:29.312Z"
+  },
+  {
+    "id": "c727997a-89e6-4039-89e5-7445f17d5681",
+    "vendorName": "ACME OFFICE SUPPLIES",
+    "invoiceNumber": "INV-2026-1042",
+    "invoiceDate": "12-Dec-2026",
+    "lineItems": [
+      {
+        "description": "Laptop accessories",
+        "quantity": 2,
+        "unitPrice": 1500,
+        "amount": 3000
+      },
+      {
+        "description": "Wireless keyboard",
+        "quantity": 3,
+        "unitPrice": 800,
+        "amount": 2400
+      },
+      {
+        "description": "USB-C adapter",
+        "quantity": 2,
+        "unitPrice": 500,
+        "amount": 1000
+      }
+    ],
+    "subtotal": 6400,
+    "tax": 1152,
+    "total": 7552,
+    "status": "Duplicate",
+    "alerts": [
+      "Possible duplicate invoice: matching file or vendor + invoice number."
+    ],
+    "fileName": "sample_supplier_invoice.pdf",
+    "fileHash": "60069f4e03734cb2dc955205cf923f14220cdf0cb3b2b849a03ebd701f8ddd57",
+    "createdAt": "2026-12-13T19:27:48.964Z"
+  },
+  {
+    "id": "a0e8a95f-bf9e-4526-b782-215c0387372b",
+    "vendorName": "ACME OFFICE SUPPLIES",
+    "invoiceNumber": "INV-2026-1042",
+    "invoiceDate": "2026-12-12",
+    "lineItems": [
+      {
+        "description": "Laptop accessories",
+        "quantity": 2,
+        "unitPrice": 1500,
+        "amount": 3000
+      },
+      {
+        "description": "Wireless keyboard",
+        "quantity": 3,
+        "unitPrice": 800,
+        "amount": 2400
+      },
+      {
+        "description": "USB-C adapter",
+        "quantity": 2,
+        "unitPrice": 500,
+        "amount": 1000
+      }
+    ],
+    "subtotal": 6400,
+    "tax": 1152,
+    "total": 7552,
+    "status": "Verified",
+    "alerts": [],
+    "fileName": "sample_supplier_invoice.pdf",
+    "fileHash": "60069f4e03734cb2dc955205cf923f14220cdf0cb3b2b849a03ebd701f8ddd57",
+    "createdAt": "2026-12-13T19:09:55.455Z"
+  }
+]
