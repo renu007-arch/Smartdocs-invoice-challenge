@@ -58,6 +58,27 @@ export default function Home() {
     }
   }
 
+  function exportJson() {
+    if (rows.length === 0) {
+      setMessage("No invoices available to export.");
+      return;
+    }
+
+    const json = JSON.stringify(rows, null, 2);
+    const blob = new Blob([json], { type: "application/json" });
+    const url = URL.createObjectURL(blob);
+    const link = document.createElement("a");
+
+    link.href = url;
+    link.download = "smartdocs-invoices.json";
+    document.body.appendChild(link);
+    link.click();
+    document.body.removeChild(link);
+
+    window.setTimeout(() => URL.revokeObjectURL(url), 1000);
+    setMessage(`Successfully exported ${rows.length} invoice record(s).`);
+  }
+
   useEffect(() => {
     void refresh();
   }, []);
@@ -392,9 +413,14 @@ export default function Home() {
                   <p>Extracted fields and verification status</p>
                 </div>
 
-                <button className="secondary" onClick={refresh}>
-                  ↻ Refresh
-                </button>
+                <div style={{ display: "flex", gap: 8, flexWrap: "wrap" }}>
+                  <button className="secondary" onClick={exportJson} disabled={rows.length === 0}>
+                    ↓ Export JSON
+                  </button>
+                  <button className="secondary" onClick={refresh}>
+                    ↻ Refresh
+                  </button>
+                </div>
               </div>
 
               {renderTable(rows.slice(0, 5))}
@@ -476,9 +502,14 @@ export default function Home() {
                   </p>
                 </div>
 
-                <button className="secondary" onClick={refresh}>
-                  ↻ Refresh
-                </button>
+                <div style={{ display: "flex", gap: 8, flexWrap: "wrap" }}>
+                  <button className="secondary" onClick={exportJson} disabled={rows.length === 0}>
+                    ↓ Export JSON
+                  </button>
+                  <button className="secondary" onClick={refresh}>
+                    ↻ Refresh
+                  </button>
+                </div>
               </div>
 
               {verificationRows.length === 0 ? (
